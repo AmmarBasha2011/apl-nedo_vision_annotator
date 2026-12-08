@@ -1,0 +1,20 @@
+{
+  "name": "nedo_vision_annotator",
+  "package": "nedo-vision-annotator",
+  "version": "1.0.0",
+  "title": "مكتبة nedo_vision_annotator للغة APL",
+  "description": "مكتبة nedo_vision_annotator للغة APL. كلمات عربية للغة APL تلف حزمة nedo_vision_annotator.",
+  "entry": "nedo_vision_annotator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nedo-vision-annotator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nedo_vision_annotator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nedo_vision_annotator"
+}
