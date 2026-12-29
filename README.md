@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة nedo_vision_annotator للغة APL
 
 مكتبة nedo_vision_annotator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nedo_vision_annotator`.
